@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mario Kart JS</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="game-container"></div>
+
+<!-- HUD -->
+<div id="hud" class="hidden">
+  <div id="position-display"><span id="position-num">8</span><span id="position-suffix">th</span></div>
+  <div id="lap-display">LAP <span id="lap-num">1</span>/3</div>
+  <div id="timer-display">0'00"00</div>
+  <div id="item-slot"><div id="item-icon"></div></div>
+  <div id="speed-display"><span id="speed-num">0</span><span class="speed-unit"> km/h</span></div>
+  <canvas id="minimap" width="200" height="200"></canvas>
+  <div id="boost-meter"><div id="boost-fill"></div></div>
+  <div id="wrong-way" class="hidden">WRONG WAY!</div>
+  <div id="event-toast" class="hidden"></div>
+</div>
+
+<!-- Countdown -->
+<div id="countdown" class="hidden"></div>
+
+<!-- Title menu -->
+<div id="menu">
+  <div class="menu-inner">
+    <h1 class="game-title"><span class="t-red">MARIO</span> <span class="t-blue">KART</span> <span class="t-yellow">JS</span></h1>
+    <p class="subtitle">Sunshine Circuit &mdash; Grand Prix</p>
+    <button id="start-btn">START RACE</button>
+    <div class="controls-help">
+      <div><b>&uarr; / W</b> accelerate &nbsp;&nbsp; <b>&darr; / S</b> brake / reverse</div>
+      <div><b>&larr; &rarr; / A D</b> steer &nbsp;&nbsp; <b>SPACE</b> hop / drift (charge mini-turbo)</div>
+      <div><b>SHIFT or E</b> use item &nbsp;&nbsp; <b>R</b> restart race</div>
+    </div>
+    <p class="version">v<span id="version"></span></p>
+  </div>
+</div>
+
+<!-- Results -->
+<div id="results" class="hidden">
+  <div class="results-inner">
+    <h2 id="results-title">FINISH!</h2>
+    <table id="results-table"></table>
+    <button id="restart-btn">RACE AGAIN</button>
+  </div>
+</div>
+
+<script src="lib/three.min.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/track.js"></script>
+<script src="js/kart.js"></script>
+<script src="js/items.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/hud.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
